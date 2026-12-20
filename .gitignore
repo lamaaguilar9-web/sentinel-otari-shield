@@ -23,7 +23,18 @@ env/
 *.db
 *.db-shm
 *.db-wal
+*.sqlite
+*.sqlite3
 otari_shield/data/
+
+# Environment, secrets & runtime logs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*keypair*.json
+*.log
 
 # Internal audit notes & OS artifacts
 AUDITORIA_HERMES_OTARI.md
